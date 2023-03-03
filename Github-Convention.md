@@ -1,8 +1,8 @@
 # 💻 Github Convention
 
 
-## 💥 Issue Convention
+* ## 💥 Issue Convention
 
-## ✅ Pull Request Convention
+* ## ✅ Pull Request Convention
 
-## 🍀 Commit Convention
+* ## 🍀 Commit Convention
