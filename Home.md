@@ -1,11 +1,6 @@
-# Just List It Wiki!
-
-Ready to list?
-
-Now, List it!
+# 📄 Just List It Wiki! 
 
 # 💻 Github Convention
-
 
 * ## 💥 Issue Convention
 
